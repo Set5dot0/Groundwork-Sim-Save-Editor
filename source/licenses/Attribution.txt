@@ -1,0 +1,10 @@
+The save format implementation uses the following format reference.
+
+Groundwork Save Editor contributors
+https://github.com/veilednet/groundwork-save-editor/tree/d94cb456958bdfa2d969c36b39526f4a29e4c16e
+
+Zstandard support from Klaus Post and contributors
+https://github.com/klauspost/compress/tree/v1.18.0
+
+Built with the Go standard library
+https://go.dev/
